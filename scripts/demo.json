@@ -1,0 +1,42 @@
+{
+  "contractId": "CAHFUUJJO7FK2SVLOJLCCMP34UU2LWRP7Y56VB2PCGPNVIUKUT3LGUYV",
+  "steps": {
+    "create_circle": {
+      "tx": "30305cbc4b260f1a20d30ee86124de41726d86104df2930759e04200929e3e43",
+      "circleId": 0
+    },
+    "join_alice": {
+      "tx": "c197f85612058b17ee8c9dce009857ddec02d03ad50c039f7785ccab841c9a38"
+    },
+    "join_bob": {
+      "tx": "870ffb4542579a57c28568841eb5f36db2abda6d3e0c4b872bbbce1c459dab28"
+    },
+    "join_carol": {
+      "tx": "efbceff0cc7d7faf58290d4c60cbfaa5aa69a813e0e926c09a4c48c21f8d35f4"
+    },
+    "members": [
+      "GAHDNBQNQJD3TFY2XC477VIQC2UO354FS46O6U7PVQCXFQ5CYOF2GMWR",
+      "GDSUK66VKMA75OOA3I6UVUPFPTMGUYIM5PJK34IUFQTYIAPRXWH5KMCG",
+      "GBJSIERCEOO5TU7IXB3BXGT3KLCK4CEHY6P55GUP6VMO2755FITLGYXY"
+    ],
+    "round0_contributors": 3,
+    "round0_deadline": 1797000056,
+    "payout": {
+      "tx": "09dce399b5528f4fd68ee709911e58818514666a9fbc2bc4ce0f473dfa43f0e3"
+    },
+    "payout_record": {
+      "amount": "300000000",
+      "recipient": "GAHDNBQNQJD3TFY2XC477VIQC2UO354FS46O6U7PVQCXFQ5CYOF2GMWR",
+      "round": 0
+    },
+    "payouts_done": 1,
+    "balances": {
+      "before": {
+        "alice": "9979.9384056"
+      },
+      "after": {
+        "alice": "10009.9384056"
+      }
+    }
+  }
+}
