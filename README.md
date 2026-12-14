@@ -22,29 +22,29 @@ automatic and verifiable, and nobody can run away with the pot.
 
 | Item | Value |
 |---|---|
-| Contract ID | `CAHFUUJJO7FK2SVLOJLCCMP34UU2LWRP7Y56VB2PCGPNVIUKUT3LGUYV` |
-| Explorer | https://stellar.expert/explorer/testnet/contract/CAHFUUJJO7FK2SVLOJLCCMP34UU2LWRP7Y56VB2PCGPNVIUKUT3LGUYV |
+| Contract ID | `CAX4RQJFBESTCVJGNWX3JIGK2KUE43XBVWEMDJQ5PB4ANNO6IK3FHCH3` |
+| Explorer | https://stellar.expert/explorer/testnet/contract/CAX4RQJFBESTCVJGNWX3JIGK2KUE43XBVWEMDJQ5PB4ANNO6IK3FHCH3 |
 | WASM hash | `49937faf247531e95a47ee9655898416a14aeb46d33199eac25f23a32469fbf1` |
-| Upload tx | `5196d0f863e46cb30d7caed94631b5673946cd9aa7dfc3aec9cb5d61a7358840` |
-| Create tx | `64ea63abcc91b7544b027bf0d3914e32537f24769cdbc39ba4b2a87976edcfa9` |
+| Upload tx | `920cd978861bfd8df84d57c51b25446b873dcde714fd6e58d3e76f33ef76eba9` |
+| Create tx | `659407dfbbfc68e5818871b7d5a755754e71e471aa746c48918677021b240b45` |
 | Token | Native XLM (Stellar Asset Contract `CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC`) |
 | Network | Stellar testnet (free — no mainnet funds used) |
 
-## Demo evidence (verified on-chain, 11 Dec 2026)
+## Demo evidence (verified on-chain, 14 Dec 2026)
 
 Circle 0 — “Arisan RT 05 Demo”: 10 XLM contribution, 3 members, 300 s rounds.
 
 | Step | Tx hash |
 |---|---|
-| Create circle | `30305cbc4b260f1a20d30ee86124de41726d86104df2930759e04200929e3e43` |
-| Join Alice | `c197f85612058b17ee8c9dce009857ddec02d03ad50c039f7785ccab841c9a38` |
-| Join Bob | `870ffb4542579a57c28568841eb5f36db2abda6d3e0c4b872bbbce1c459dab28` |
-| Join Carol | `efbceff0cc7d7faf58290d4c60cbfaa5aa69a813e0e926c09a4c48c21f8d35f4` |
-| Payout round 0 | `09dce399b5528f4fd68ee709911e58818514666a9fbc2bc4ce0f473dfa43f0e3` (ledger 6195284, successful) |
+| Create circle | `2e8f2f67888c974c98ffd0bc32a1378c4b5680783904d653b07a9cb98d01f687` |
+| Join Alice | `1f19bda66c9a8043db88bcde97accbc376a320f617f29cb79e7d7493f19d9a5a` |
+| Join Bob | `df1e75904923e7c3fcead43b3ff383ff13b3884dd51568e69bc1664bce9df546` |
+| Join Carol | `749c755cb5a6ef04facca6012bfe8c37678832e8774a5bbe605fffb6e6479ddf` |
+| Payout round 0 | `fe107b388714747cffc760ffa43512011f52aa227754f0490501d90b247d7b76` (successful) |
 
 Payout record (read back from the contract): round 0 → Alice
 (`GAHDNBQNQJD3TFY2XC477VIQC2UO354FS46O6U7PVQCXFQ5CYOF2GMWR`), **30 XLM**
-(3 contributors × 10 XLM). Alice's balance: 9,979.9384056 → **10,009.9384056 XLM**
+(3 contributors × 10 XLM). Alice's balance: 9,999.9066293 → **10,029.9066293 XLM**
 (+30.0000000 exactly). Full log: [`scripts/demo.json`](scripts/demo.json).
 
 ## How it works
