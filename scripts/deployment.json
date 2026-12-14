@@ -1,11 +1,10 @@
 {
   "network": "testnet",
-  "contractId": "CAHFUUJJO7FK2SVLOJLCCMP34UU2LWRP7Y56VB2PCGPNVIUKUT3LGUYV",
+  "contractId": "CAX4RQJFBESTCVJGNWX3JIGK2KUE43XBVWEMDJQ5PB4ANNO6IK3FHCH3",
   "wasmHash": "49937faf247531e95a47ee9655898416a14aeb46d33199eac25f23a32469fbf1",
-  "uploadTxHash": "5196d0f863e46cb30d7caed94631b5673946cd9aa7dfc3aec9cb5d61a7358840",
-  "createTxHash": "64ea63abcc91b7544b027bf0d3914e32537f24769cdbc39ba4b2a87976edcfa9",
+  "uploadTxHash": "920cd978861bfd8df84d57c51b25446b873dcde714fd6e58d3e76f33ef76eba9",
+  "createTxHash": "659407dfbbfc68e5818871b7d5a755754e71e471aa746c48918677021b240b45",
   "deployer": "GDG2FSBV4KLU4O6ICPAXOJOIGMD2NOIG2WW7YDCK47TKMIUMEZTAQZT2",
-  "explorer": "https://stellar.expert/explorer/testnet/contract/CAHFUUJJO7FK2SVLOJLCCMP34UU2LWRP7Y56VB2PCGPNVIUKUT3LGUYV",
-  "deployedAt": "2026-12-11T14:35:43.855Z",
-  "note": "Recovered from on-chain create tx; contract ID verified via circle_count simulation."
+  "explorer": "https://stellar.expert/explorer/testnet/contract/CAX4RQJFBESTCVJGNWX3JIGK2KUE43XBVWEMDJQ5PB4ANNO6IK3FHCH3",
+  "deployedAt": "2026-12-14T02:03:34.416Z"
 }
