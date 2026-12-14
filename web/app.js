@@ -2,7 +2,7 @@
 // Static page, no build step. Talks to Soroban RPC + Horizon directly.
 import * as StellarSdk from "https://cdn.jsdelivr.net/npm/@stellar/stellar-sdk@17.5.0/+esm";
 
-const CONTRACT_ID = "CAHFUUJJO7FK2SVLOJLCCMP34UU2LWRP7Y56VB2PCGPNVIUKUT3LGUYV";
+const CONTRACT_ID = "CAX4RQJFBESTCVJGNWX3JIGK2KUE43XBVWEMDJQ5PB4ANNO6IK3FHCH3";
 const RPC_URL = "https://soroban-testnet.stellar.org";
 const HORIZON_URL = "https://horizon-testnet.stellar.org";
 const SAC = "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC"; // native XLM
