@@ -1,0 +1,16 @@
+# Build output
+arisan/target/
+target/
+
+# Dependencies
+scripts/node_modules/
+node_modules/
+
+# Local tooling binaries (stellar-cli, ~175 MB — install separately)
+tools/
+
+# Local settings / identities — never commit keys
+.soroban/
+.stellar/
+*.secret
+.env
